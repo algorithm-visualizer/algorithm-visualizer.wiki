@@ -1,0 +1,175 @@
+# GraphTracer
+
+Visualize an adjacency matrix into a graph. [Usage](https://github.com/search?q=GraphTracer+repo%3Aalgorithm-visualizer%2Falgorithms&type=Code)
+
+## Methods
+
+<table>
+  <thead>
+    <th>Name</th>
+    <th>Description</th>
+    <th></th>
+  </thead>
+  <tbody>
+    <tr>
+      <td align="right"><b>GraphTracer</b></td>
+      <td>Create a GraphTracer object.</td>
+      <td><a href="https://github.com/search?q=GraphTracer+GraphTracer+repo%3Aalgorithm-visualizer%2Falgorithms&type=Code">Usage</a></td>
+    </tr>
+    <tr>
+      <td colspan="3">
+        <pre lang="java">new GraphTracer(String title = "GraphTracer")</pre>
+      </td>
+    </tr>
+    <tr>
+      <td align="right"><b>set</b></td>
+      <td>Set <code>array2d</code> to visualize.</td>
+      <td><a href="https://github.com/search?q=GraphTracer+set+repo%3Aalgorithm-visualizer%2Falgorithms&type=Code">Usage</a></td>
+    </tr>
+    <tr>
+      <td colspan="3">
+        <pre lang="java">GraphTracer set(Object[][] array2d = [])</pre>
+      </td>
+    </tr>
+    <tr>
+      <td align="right"><b>reset</b></td>
+      <td>Reset data.</td>
+      <td><a href="https://github.com/search?q=GraphTracer+reset+repo%3Aalgorithm-visualizer%2Falgorithms&type=Code">Usage</a></td>
+    </tr>
+    <tr>
+      <td colspan="3">
+        <pre lang="java">GraphTracer reset()</pre>
+      </td>
+    </tr>
+    <tr>
+      <td align="right"><b>delay</b></td>
+      <td>Pause to show changes in all tracers.</td>
+      <td><a href="https://github.com/search?q=GraphTracer+delay+repo%3Aalgorithm-visualizer%2Falgorithms&type=Code">Usage</a></td>
+    </tr>
+    <tr>
+      <td colspan="3">
+        <pre lang="java">GraphTracer delay()</pre>
+      </td>
+    </tr>
+    <tr>
+      <td align="right"><b>directed</b></td>
+      <td>Make the graph directed.</td>
+      <td><a href="https://github.com/search?q=GraphTracer+directed+repo%3Aalgorithm-visualizer%2Falgorithms&type=Code">Usage</a></td>
+    </tr>
+    <tr>
+      <td colspan="3">
+        <pre lang="java">GraphTracer directed(boolean isDirected = true)</pre>
+      </td>
+    </tr>
+    <tr>
+      <td align="right"><b>weighted</b></td>
+      <td>Make the graph weighted.</td>
+      <td><a href="https://github.com/search?q=GraphTracer+weighted+repo%3Aalgorithm-visualizer%2Falgorithms&type=Code">Usage</a></td>
+    </tr>
+    <tr>
+      <td colspan="3">
+        <pre lang="java">GraphTracer weighted(boolean isWeighted = true)</pre>
+      </td>
+    </tr>
+    <tr>
+      <td align="right"><b>addNode</b></td>
+      <td>Add a node.</td>
+      <td><a href="https://github.com/search?q=GraphTracer+addNode+repo%3Aalgorithm-visualizer%2Falgorithms&type=Code">Usage</a></td>
+    </tr>
+    <tr>
+      <td colspan="3">
+        <pre lang="java">GraphTracer addNode(Object id, double weight = null, int visitedCount = 0, int selectedCount = 0, double x = 0, double y = 0)</pre>
+      </td>
+    </tr>
+    <tr>
+      <td align="right"><b>addEdge</b></td>
+      <td>Add an edge connecting from <code>source</code> to <code>target</code>.</td>
+      <td><a href="https://github.com/search?q=GraphTracer+addEdge+repo%3Aalgorithm-visualizer%2Falgorithms&type=Code">Usage</a></td>
+    </tr>
+    <tr>
+      <td colspan="3">
+        <pre lang="java">GraphTracer addEdge(Object source, Object target, double weight = null, int visitedCount = 0, int selectedCount = 0)</pre>
+      </td>
+    </tr>
+    <tr>
+      <td align="right"><b>layoutCircle</b></td>
+      <td>Arrange nodes on a circular layout.</td>
+      <td><a href="https://github.com/search?q=GraphTracer+layoutCircle+repo%3Aalgorithm-visualizer%2Falgorithms&type=Code">Usage</a></td>
+    </tr>
+    <tr>
+      <td colspan="3">
+        <pre lang="java">GraphTracer layoutCircle()</pre>
+      </td>
+    </tr>
+    <tr>
+      <td align="right"><b>layoutTree</b></td>
+      <td>Arrange nodes on a tree layout having <code>root</code> as its root node.</td>
+      <td><a href="https://github.com/search?q=GraphTracer+layoutTree+repo%3Aalgorithm-visualizer%2Falgorithms&type=Code">Usage</a></td>
+    </tr>
+    <tr>
+      <td colspan="3">
+        <pre lang="java">GraphTracer layoutTree(Object root = 0, boolean sorted = false)</pre>
+      </td>
+    </tr>
+    <tr>
+      <td align="right"><b>layoutRandom</b></td>
+      <td>Arrange nodes randomly.</td>
+      <td><a href="https://github.com/search?q=GraphTracer+layoutRandom+repo%3Aalgorithm-visualizer%2Falgorithms&type=Code">Usage</a></td>
+    </tr>
+    <tr>
+      <td colspan="3">
+        <pre lang="java">GraphTracer layoutRandom()</pre>
+      </td>
+    </tr>
+    <tr>
+      <td align="right"><b>visit</b></td>
+      <td>Visit <code>target</code> from <code>source</code>.</td>
+      <td><a href="https://github.com/search?q=GraphTracer+visit+repo%3Aalgorithm-visualizer%2Falgorithms&type=Code">Usage</a></td>
+    </tr>
+    <tr>
+      <td colspan="3">
+        <pre lang="java">GraphTracer visit(Object target, Object source = null, double weight = null)</pre>
+      </td>
+    </tr>
+    <tr>
+      <td align="right"><b>leave</b></td>
+      <td>Return from <code>target</code> to <code>source</code>.</td>
+      <td><a href="https://github.com/search?q=GraphTracer+leave+repo%3Aalgorithm-visualizer%2Falgorithms&type=Code">Usage</a></td>
+    </tr>
+    <tr>
+      <td colspan="3">
+        <pre lang="java">GraphTracer leave(Object target, Object source = null, double weight = null)</pre>
+      </td>
+    </tr>
+    <tr>
+      <td align="right"><b>select</b></td>
+      <td>Select <code>target</code> from <code>source</code>.</td>
+      <td><a href="https://github.com/search?q=GraphTracer+select+repo%3Aalgorithm-visualizer%2Falgorithms&type=Code">Usage</a></td>
+    </tr>
+    <tr>
+      <td colspan="3">
+        <pre lang="java">GraphTracer select(Object target, Object source = null)</pre>
+      </td>
+    </tr>
+    <tr>
+      <td align="right"><b>deselect</b></td>
+      <td>Stop selecting <code>target</code> from <code>source</code>.</td>
+      <td><a href="https://github.com/search?q=GraphTracer+deselect+repo%3Aalgorithm-visualizer%2Falgorithms&type=Code">Usage</a></td>
+    </tr>
+    <tr>
+      <td colspan="3">
+        <pre lang="java">GraphTracer deselect(Object target, Object source = null)</pre>
+      </td>
+    </tr>
+    <tr>
+      <td align="right"><b>log</b></td>
+      <td>Log graph traversals.</td>
+      <td><a href="https://github.com/search?q=GraphTracer+log+repo%3Aalgorithm-visualizer%2Falgorithms&type=Code">Usage</a></td>
+    </tr>
+    <tr>
+      <td colspan="3">
+        <pre lang="java">GraphTracer log(LogTracer logTracer)</pre>
+      </td>
+    </tr>
+  </tbody>
+</table>
