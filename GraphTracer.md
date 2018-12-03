@@ -78,7 +78,27 @@ Visualize an adjacency matrix into a graph. [Usage](https://github.com/search?q=
     </tr>
     <tr>
       <td colspan="3">
-        <pre lang="java">GraphTracer addNode(Object id, double weight = null, int visitedCount = 0, int selectedCount = 0, double x = 0, double y = 0)</pre>
+        <pre lang="java">GraphTracer addNode(Object id, double weight = null, double x = 0, double y = 0, int visitedCount = 0, int selectedCount = 0)</pre>
+      </td>
+    </tr>
+    <tr>
+      <td align="right"><b>updateNode</b></td>
+      <td>Update a node.</td>
+      <td><a href="https://github.com/search?q=GraphTracer+updateNode+repo%3Aalgorithm-visualizer%2Falgorithms&type=Code">Usage</a></td>
+    </tr>
+    <tr>
+      <td colspan="3">
+        <pre lang="java">GraphTracer updateNode(Object id, double weight = undefined, double x = undefined, double y = undefined, int visitedCount = undefined, int selectedCount = undefined)</pre>
+      </td>
+    </tr>
+    <tr>
+      <td align="right"><b>removeNode</b></td>
+      <td>Remove a node.</td>
+      <td><a href="https://github.com/search?q=GraphTracer+removeNode+repo%3Aalgorithm-visualizer%2Falgorithms&type=Code">Usage</a></td>
+    </tr>
+    <tr>
+      <td colspan="3">
+        <pre lang="java">GraphTracer removeNode(Object id)</pre>
       </td>
     </tr>
     <tr>
@@ -89,6 +109,26 @@ Visualize an adjacency matrix into a graph. [Usage](https://github.com/search?q=
     <tr>
       <td colspan="3">
         <pre lang="java">GraphTracer addEdge(Object source, Object target, double weight = null, int visitedCount = 0, int selectedCount = 0)</pre>
+      </td>
+    </tr>
+    <tr>
+      <td align="right"><b>updateEdge</b></td>
+      <td>Update an edge connecting from <code>source</code> to <code>target</code>.</td>
+      <td><a href="https://github.com/search?q=GraphTracer+updateEdge+repo%3Aalgorithm-visualizer%2Falgorithms&type=Code">Usage</a></td>
+    </tr>
+    <tr>
+      <td colspan="3">
+        <pre lang="java">GraphTracer updateEdge(Object source, Object target, double weight = undefined, int visitedCount = undefined, int selectedCount = undefined)</pre>
+      </td>
+    </tr>
+    <tr>
+      <td align="right"><b>removeEdge</b></td>
+      <td>Remove an edge connecting from <code>source</code> to <code>target</code>.</td>
+      <td><a href="https://github.com/search?q=GraphTracer+removeEdge+repo%3Aalgorithm-visualizer%2Falgorithms&type=Code">Usage</a></td>
+    </tr>
+    <tr>
+      <td colspan="3">
+        <pre lang="java">GraphTracer removeEdge(Object source, Object target)</pre>
       </td>
     </tr>
     <tr>
